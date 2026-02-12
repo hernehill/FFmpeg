@@ -1,6 +1,6 @@
 name = "ffmpeg"
 
-version = "8.0.0.hh.1.0.0"
+version = "8.0.0.hh.1.1.0"
 
 authors = [
     "FFmpeg",
@@ -17,6 +17,7 @@ requires = [
     "nasm",
     "yasm",
     "x264",
+    "x265",
     "libpng",
     "freetype",
     "harfbuzz",

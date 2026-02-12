@@ -33,6 +33,7 @@ ExternalProject_add(
         --disable-shared
         --enable-ffplay
         --enable-libx264
+        --enable-libx265
         --enable-decoder=mp3
         --enable-libfontconfig
         --enable-libfreetype
