@@ -22,7 +22,6 @@ requires = [
     "fontconfig",
     "freetype",
     "harfbuzz",
-    "zimg",
 ]
 
 private_build_requires = ["visual_studio"]

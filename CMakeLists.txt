@@ -28,7 +28,7 @@ set(ffmpeg_feature_flags
     --enable-libfontconfig
     --enable-libfreetype
     --enable-libharfbuzz
-    --enable-libzimg
+    # --enable-libzimg
 )
 
 if(WIN32)
