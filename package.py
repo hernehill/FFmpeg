@@ -19,11 +19,13 @@ requires = [
     "x264",
     "x265",
     "libpng",
+    "fontconfig",
     "freetype",
     "harfbuzz",
+    "zimg",
 ]
 
-private_build_requires = []
+private_build_requires = ["visual_studio"]
 
 variants = []
 
@@ -37,7 +39,7 @@ def commands():
     # and not any one installed in the system that may be available
     # in /usr/bin. Use prepend here.
     env.PATH.prepend("{root}/bin")
-    env.LD_LIBRARY_PATH.append("{root}/lib")
+    env.PATH.append("{root}/lib")
 
 
 build_system = "cmake"
