@@ -55,6 +55,16 @@ if(WIN32)
             --pkg-config=${PKGCONF_EXECUTABLE}
             --pkg-config-flags=--static
             --toolchain=msvc
+            # configure invokes cl.exe with neither /MT nor /MD, and MSVC's
+            # implicit default is /MT (static CRT). x265 and every other
+            # dependency here build with /MD (dynamic CRT), so without
+            # this, FFmpeg's own objects - and its configure-time link
+            # probes - mismatch and fail with LNK2038/unresolved __imp_*
+            # CRT symbols. This is unrelated to --enable-static/
+            # --disable-shared above, which still keeps FFmpeg's own libs
+            # as static archives.
+            --extra-cflags=-MD
+            --extra-cxxflags=-MD
             ${ffmpeg_feature_flags}
     )
 

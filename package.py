@@ -1,6 +1,6 @@
 name = "ffmpeg"
 
-version = "8.0.0.hh.1.1.0"
+version = "8.0.0.hh.1.1.1"
 
 authors = [
     "FFmpeg",
