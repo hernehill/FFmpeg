@@ -1,6 +1,6 @@
 name = "ffmpeg"
 
-version = "8.0.0.hh.1.1.1"
+version = "8.0.0.hh.1.1.2"
 
 authors = [
     "FFmpeg",
@@ -38,7 +38,7 @@ def commands():
     # and not any one installed in the system that may be available
     # in /usr/bin. Use prepend here.
     env.PATH.prepend("{root}/bin")
-    env.PATH.append("{root}/lib")
+    env.LIB.append("{root}/lib")
 
 
 build_system = "cmake"
